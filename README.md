@@ -12,4 +12,6 @@ This repository contains a AI Model and AI API for Shrimpu application
 
 - Tensorflow for load model.h5
 - FastAPI for build API with CORSMidleware
-- Hosting API by IoT Server q
+- Hosting API by IoT Server
+
+## Readmore at [https://colab.research.google.com/drive/1OnCOOR-Ewl6lUzwqYznfQMsBiDn251Y-#scrollTo=ed772e4a](https://drive.google.com/file/d/1OnCOOR-Ewl6lUzwqYznfQMsBiDn251Y-/view?usp=sharing)
